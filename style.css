@@ -53,7 +53,7 @@
 }
 /* page title section :start */
 .page-title{
-    background-image:url(/Images/backgro.jpg);
+    background-image:url(Images/backgro.jpg);
     height: 250px;
     background-repeat: no-repeat;
     background-size: cover;
@@ -69,7 +69,7 @@
 
 }
 /* page title section :end */
-.interview-card img{
+.interview-card {
     height: 350px;       
     width: 100%;
     object-fit: cover;   
