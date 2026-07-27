@@ -1,0 +1,77 @@
+.nav-link{
+    color: white !important;
+}
+/* =========Homepage start======= */
+/* banner start */
+.banner-img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+.feature-img{
+    width:100%;
+    height: 300px;
+    object-fit: cover;
+}
+/* banner end */
+.image{
+   
+   height: 150px;
+   object-fit: cover;    
+}
+.card-css{
+    transition: all .3s ease;
+}
+.card-css:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--bs-box-shadow-lg);
+}
+/* ===========Hompage end========= */
+/* page title section :start */
+.page-title{
+    background-image:url(/Images/bannaer.jpg);
+    height: 250px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    color:white;
+}
+.page-title h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:36px ;
+    font-weight:700 ;
+    line-height: 40px;
+
+}
+/* page title section :end */
+.img-size{
+ width: 100%;
+ height:300px;
+ object-fit: cover;
+
+}
+/* page title section :start */
+.page-title{
+    background-image:url(/Images/backgro.jpg);
+    height: 250px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    color:white;
+}
+.page-title h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:36px ;
+    font-weight:700 ;
+    line-height: 40px;
+
+}
+/* page title section :end */
+.interview-card img{
+    height: 350px;       
+    width: 100%;
+    object-fit: cover;   
+    object-position: top; 
+}
