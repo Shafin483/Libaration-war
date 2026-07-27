@@ -69,9 +69,3 @@
 
 }
 /* page title section :end */
-.interview-card {
-    height: 350px;       
-    width: 100%;
-    object-fit: cover;   
-    object-position: top; 
-}
